@@ -1,8 +1,15 @@
 # NORI Printables
 
-3D-printable parts for NORI robots — repair and replacement parts you can
-print yourself. Everything here is free to use, modify, and sell under
-[CC BY 4.0](LICENSE); just credit Nori Robotics.
+3D-printable parts for NORI robots. Everything here is free to use, modify,
+and sell under [CC BY 4.0](LICENSE); just credit Nori Robotics.
+
+Three kinds of parts live here:
+
+- **Spares** — replacement parts you can print instead of waiting on us.
+- **Custom end effectors** — attachment-point geometry for designing your own
+  tools and grippers that mount to the robot.
+- **Cosmetics** — covers and trim you can restyle or reprint in your own
+  colors and materials.
 
 These files are print-ready exports. They are **not** the robot's design CAD —
 for a simulation-ready model of the robot itself, see
@@ -36,8 +43,9 @@ default is PLA or PETG, 0.2 mm layers, 3 walls, 25% infill.
 ## Something broken or missing?
 
 Open an [issue](https://github.com/Nori-Robotics/nori-printables/issues) —
-tell us the model, the part, and what happened. If a part you need isn't
-here yet, ask; if we can release it, we will.
+tell us the model and the part. Whether it's a spare that isn't published
+yet or an interface you need for a custom attachment: if we can release
+it, we will.
 
 ## License
 

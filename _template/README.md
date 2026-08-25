@@ -3,6 +3,7 @@
 One sentence: what this part is and where it goes on the robot.
 
 **Model:** A3
+**Type:** spare | end effector | cosmetic
 **Rev:** 1
 **Files:** `part-name.stl` (print), `part-name.step` (edit)
 
