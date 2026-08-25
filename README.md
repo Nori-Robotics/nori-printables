@@ -1,0 +1,48 @@
+# NORI Printables
+
+3D-printable parts for NORI robots — repair and replacement parts you can
+print yourself. Everything here is free to use, modify, and sell under
+[CC BY 4.0](LICENSE); just credit Nori Robotics.
+
+These files are print-ready exports. They are **not** the robot's design CAD —
+for a simulation-ready model of the robot itself, see
+[nori_description](https://github.com/Nori-Robotics/nori_description).
+
+## Finding your part
+
+Parts are organized by robot model, one folder per part:
+
+```
+<model>/<part-name>/
+├── README.md          what it is, where it goes, print settings
+├── <part-name>.stl    print this
+├── <part-name>.step   edit this (included where available)
+└── images/            what it looks like installed
+```
+
+| Model | Parts |
+|---|---|
+| [A3](a3/) | see folder |
+| [L2](l2/) | see folder |
+
+Download an individual file from its folder, or grab everything for a model
+from the [latest release](https://github.com/Nori-Robotics/nori-printables/releases).
+
+## Printing
+
+Each part's README lists tested settings. Unless it says otherwise, a safe
+default is PLA or PETG, 0.2 mm layers, 3 walls, 25% infill.
+
+## Something broken or missing?
+
+Open an [issue](https://github.com/Nori-Robotics/nori-printables/issues) —
+tell us the model, the part, and what happened. If a part you need isn't
+here yet, ask; if we can release it, we will.
+
+## License
+
+Everything in this repository is licensed under
+[Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0).
+You may use, modify, distribute, and sell these parts and derivatives,
+commercially or otherwise, as long as you credit Nori Robotics and note
+any changes you made.
