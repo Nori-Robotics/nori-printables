@@ -1,6 +1,6 @@
 # NORI Printables
 
-3D-printable parts for NORI robots. Everything here is free to use, modify,
+3D-printable parts for Nori robots. Everything here is free to use, modify,
 and sell under [CC BY 4.0](LICENSE); just credit Nori Robotics.
 
 Three kinds of parts live here:
@@ -21,14 +21,13 @@ Parts are organized by robot model, one folder per part:
 
 ```
 <model>/<part-name>/
-├── README.md          what it is, where it goes, print settings
-├── <part-name>.stl    print this
-├── <part-name>.step   edit this — import into your CAD tool to design against
-└── images/            what it looks like installed
+├── README.md          description, print settings, etc
+├── <part-name>.stl    print ready
+├── <part-name>.step   edit/design ready
+└── images/            preview
 ```
 
-Every part ships in both formats: STEP if you're modifying it or designing
-something that mates with it, STL if you just want to print it.
+Every part ships in both formats.
 
 | Model | Parts |
 |---|---|
@@ -41,7 +40,7 @@ from the [latest release](https://github.com/Nori-Robotics/nori-printables/relea
 ## Printing
 
 Each part's README lists tested settings. Unless it says otherwise, a safe
-default is PLA or PETG, 0.2 mm layers, 3 walls, 25% infill.
+default is PLA or PETG, 0.2 mm layers, 3 walls, 15% infill.
 
 ## Something broken or missing?
 
