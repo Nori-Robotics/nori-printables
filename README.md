@@ -23,9 +23,12 @@ Parts are organized by robot model, one folder per part:
 <model>/<part-name>/
 ├── README.md          what it is, where it goes, print settings
 ├── <part-name>.stl    print this
-├── <part-name>.step   edit this (included where available)
+├── <part-name>.step   edit this — import into your CAD tool to design against
 └── images/            what it looks like installed
 ```
+
+Every part ships in both formats: STEP if you're modifying it or designing
+something that mates with it, STL if you just want to print it.
 
 | Model | Parts |
 |---|---|

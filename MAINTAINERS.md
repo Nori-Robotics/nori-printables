@@ -10,18 +10,18 @@ The editable design CAD for released parts lives on the CAD release drive:
 /Volumes/Elements SE/Nori/CAD_Releases/
 ```
 
-This repo holds **exports only** (STL always; STEP when we're comfortable
-shipping editable geometry for that part). Never treat the files here as the
-master — regenerate them from the drive copy. If the drive copy moves, update
-this file.
+This repo holds **exports only** — both STEP and STL for every part. STEP is
+what people designing against the part need; STL is what slicers eat. Never
+treat the files here as the master — regenerate them from the drive copy. If
+the drive copy moves, update this file.
 
 ## Adding a part
 
 1. Put the master CAD in `CAD_Releases/` on the drive.
 2. Create `<model>/<part-name>/` here (kebab-case, e.g. `a3/gripper-attachment-points/`).
    Copy `_template/README.md` in and fill it out.
-3. Export STL (and STEP if shipping it) into the folder. Name files after the
-   folder: `gripper-attachment-points.stl`.
+3. Export STEP and STL into the folder. Name files after the folder:
+   `gripper-attachment-points.step`, `gripper-attachment-points.stl`.
 4. Print one. Record the settings that worked in the part README — don't
    publish untested settings.
 5. Add a photo or render to `images/`.
